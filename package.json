@@ -1,0 +1,16 @@
+{
+  "name": "polimap-scoring",
+  "version": "1.0.0",
+  "description": "The scoring formula and 20 questions behind the PoliMap political compass test.",
+  "license": "MIT",
+  "type": "module",
+  "homepage": "https://www.thepolimap.com/methodology",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5",
+    "vitest": "^3"
+  }
+}
